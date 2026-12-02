@@ -1,6 +1,12 @@
-<div align="center">
-  <img src="./assets/header-zh.svg" alt="JichinX — Android、后端与 AI 智能体工程师" width="100%" />
-</div>
+<h1 align="center">许继昌 · JichinX</h1>
+
+<p align="center">
+  <strong>Android · 后端 · AI 智能体</strong>
+</p>
+
+<p align="center">
+  连接移动端、后端服务与 AI，构建真正可用的产品。
+</p>
 
 <p align="center">
   <a href="https://github.com/JichinX/JichinX/blob/main/README.md">English</a>
@@ -64,4 +70,4 @@ Android 产品、后端系统和开发者工具展开合作。
 
 ---
 
-<sub>本主页仅使用仓库内的 SVG 资源和纯文本，不依赖第三方图片服务。</sub>
+<sub>本主页仅使用 GitHub Markdown 和纯文本，不加载第三方图片。</sub>

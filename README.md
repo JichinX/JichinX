@@ -1,6 +1,12 @@
-<div align="center">
-  <img src="./assets/header-en.svg" alt="JichinX — Android, Backend and AI Agent Engineer" width="100%" />
-</div>
+<h1 align="center">许继昌 · JichinX</h1>
+
+<p align="center">
+  <strong>Android · Backend · AI Agents</strong>
+</p>
+
+<p align="center">
+  Building reliable products across mobile, backend, and AI.
+</p>
 
 <p align="center">
   <a href="https://github.com/JichinX/JichinX/blob/main/README_CN.md">简体中文</a>
@@ -70,5 +76,5 @@ one of the repositories above.
 
 ---
 
-<sub>This profile uses local SVG assets and plain text only. No third-party image
-services are required to render its content.</sub>
+<sub>This profile uses GitHub-flavored Markdown and plain text only. No third-party
+images are required to render its content.</sub>
