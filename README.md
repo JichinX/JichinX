@@ -1,114 +1,74 @@
-<!-- 酷炫的动态背景效果 -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B6B,50:4ECDC4,100:45B7D1&height=200&section=header&text=Hey%20there!%20👋&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=I'm%20JichinX&descAlignY=55&descSize=25"/>
-
-<!-- 打字效果 -->
-<p align="center">
-  <a href="https://github.com/JichinX">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=4ECDC4&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=Android+Developer+%F0%9F%93%B1;Backend+Engineer+%F0%9F%96%A5%EF%B8%8F;AI+Agent+Explorer+%F0%9F%A4%96" alt="Typing SVG" />
-  </a>
-</p>
-
-<!-- 分割线 -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-## 👨‍💻 About Me
-
-```yaml
-name: 许继昌 (JichinX)
-location: China 🇨🇳
-focus: Android Development & Backend Services
-current_exploration: AI Agent Development
-os: macOS 🍎
-motto: "Build robust systems, ship quality code"
-```
-
-<!-- 关于我的卡片 -->
-<table>
-<tr>
-<td width="50%">
-<h3 align="center">🎯 What I Do</h3>
-<p align="center">
-  <br/>
-  📱 Android app development (Java/Kotlin)<br/>
-  🚀 Backend services with Go & Python<br/>
-  🐳 Containerized deployments (Docker/K8s)<br/>
-  🤖 Exploring AI agent technologies
-</p>
-</td>
-<td width="50%">
-<h3 align="center">🌍 Tech Environment</h3>
-<p align="center">
-  <br/>
-  💻 IDE: JetBrains / Zed / VS Code<br/>
-  🐧 Familiar with *nix systems<br/>
-  🍎 Development on macOS<br/>
-  📚 Continuous learner
-</p>
-</td>
-</tr>
-</table>
-
-<!-- 分割线 -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-## 🛠️ Tech Stack
+<div align="center">
+  <img src="./assets/header-en.svg" alt="JichinX — Android, Backend and AI Agent Engineer" width="100%" />
+</div>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,kotlin,go,python,android,postgres,mysql,redis,docker,kubernetes,git,linux,idea,vscode" />
+  <a href="https://github.com/JichinX/JichinX/blob/main/README_CN.md">简体中文</a>
+  &nbsp;·&nbsp;
+  <a href="https://JichinX.github.io/">Blog</a>
+  &nbsp;·&nbsp;
+  <a href="#featured-work">Featured work</a>
 </p>
 
-<p align="center">
-  <b>Languages:</b> Java • Kotlin • Go • Python &nbsp;&nbsp;&nbsp;
-  <b>Mobile:</b> Android &nbsp;&nbsp;&nbsp;
-  <b>Backend:</b> Gin • Beego • GoFrame • FastAPI • SQLAlchemy<br/>
-  <b>Databases:</b> PostgreSQL • MySQL • Redis &nbsp;&nbsp;&nbsp;
-  <b>DevOps:</b> Docker • K8s &nbsp;&nbsp;&nbsp;
-  <b>IDE:</b> JetBrains • Zed • VS Code
-</p>
+## About
 
-<!-- 分割线 -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+I'm 许继昌 (JichinX), an Android and backend engineer based in Qingdao, China. I
+care about maintainable architecture, practical automation, and turning AI agent
+ideas into tools that people can actually use.
 
-## 📊 GitHub Stats
+My current focus is the intersection of mobile engineering, backend services, and
+AI agent infrastructure. I'm open to collaboration on Android products, backend
+systems, and developer tooling.
 
-<p align="center">
-  <a href="https://github.com/JichinX">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=JichinX&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JichinX&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
-  </a>
-</p>
+## Featured work
 
-<!-- 活动图 -->
-<p align="center">
-  <a href="https://github.com/JichinX">
-    <img src="https://github-readme-activity-graph.vercel.app/api/graph?username=JichinX&bg_color=0D1117&color=4ECDC4&line=4ECDC4&point=FF6B6B&area=true&hide_border=true" width="100%"/>
-  </a>
-</p>
+### [codex-glm-proxy](https://github.com/JichinX/codex-glm-proxy)
 
-<!-- 分割线 -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+A local Python proxy that connects OpenAI Codex CLI with GLM models. It supports
+streaming responses and tool calling, making different model providers easier to
+use in day-to-day development.
 
-## 🏆 Achievements
+`Python` · `LLM` · `OpenAI Codex` · `Developer Tooling`
 
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=JichinX&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=15" width="100%"/>
-  </a>
-</p>
+### [AutoClick](https://github.com/JichinX/AutoClick)
 
-<!-- 分割线 -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+An Android automation utility written in Kotlin. The project focuses on a direct
+mobile workflow and a lightweight user experience.
 
-## 🤝 Let's Connect
+`Android` · `Kotlin` · `Automation`
 
-<p align="center">
-  <i>Feel free to explore my repositories! Currently diving deep into AI agent development 🤖</i>
-</p>
+### [Kubernetes management center](https://github.com/JichinX/CS-Backend)
 
-<!-- 底部波浪效果 -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:45B7D1,50:4ECDC4,100:FF6B6B&height=120&section=footer"/>
+A set of backend, proxy, and dashboard components for managing Kubernetes
+clusters. The project covers service integration, cluster management, and a
+web-based control surface.
 
-<!-- 访客计数 -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=JichinX&color=4ECDC4&style=flat-square&label=Profile+Views"/>
-</p>
+[Backend](https://github.com/JichinX/CS-Backend) ·
+[Proxy](https://github.com/JichinX/CS-Proxy) ·
+[Dashboard](https://github.com/JichinX/CS-Dashboard)
+
+## What I work with
+
+**Languages:** Java · Kotlin · Go · Python<br />
+**Mobile:** Android<br />
+**Backend:** Gin · Beego · GoFrame · FastAPI · SQLAlchemy<br />
+**Data:** PostgreSQL · MySQL · Redis<br />
+**Infrastructure:** Docker · Kubernetes · Linux<br />
+**Tools:** JetBrains IDEs · Zed · VS Code · Git
+
+## Current exploration
+
+- Building practical AI agent workflows with Codex, LangChain, LlamaIndex, and AutoGen.
+- Connecting AI coding tools to different model providers through local services.
+- Designing backend services that are simple to deploy and operate.
+
+## Connect
+
+I'm happy to exchange ideas about Android, backend architecture, or AI agent
+engineering. Start with my [blog](https://JichinX.github.io/) or open an issue in
+one of the repositories above.
+
+---
+
+<sub>This profile uses local SVG assets and plain text only. No third-party image
+services are required to render its content.</sub>

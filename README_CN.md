@@ -1,114 +1,67 @@
-<!-- 酷炫的动态背景效果 -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B6B,50:4ECDC4,100:45B7D1&height=200&section=header&text=你好呀!%20👋&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=我是%20JichinX&descAlignY=55&descSize=25"/>
-
-<!-- 打字效果 -->
-<p align="center">
-  <a href="https://github.com/JichinX">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=4ECDC4&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=Android+开发者+%F0%9F%93%B1;后端工程师+%F0%9F%96%A5%EF%B8%8F;智能体探索者+%F0%9F%A4%96" alt="Typing SVG" />
-  </a>
-</p>
-
-<!-- 分割线 -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-## 👨‍💻 关于我
-
-```yaml
-姓名: 许继昌 (JichinX)
-坐标: 中国 🇨🇳
-专注领域: Android 开发 & 后端服务
-当前探索: AI 智能体开发
-操作系统: macOS 🍎
-座右铭: "构建健壮系统，交付优质代码"
-```
-
-<!-- 关于我的卡片 -->
-<table>
-<tr>
-<td width="50%">
-<h3 align="center">🎯 我在做什么</h3>
-<p align="center">
-  <br/>
-  📱 Android 应用开发 (Java/Kotlin)<br/>
-  🚀 Go & Python 后端服务<br/>
-  🐳 容器化部署 (Docker/K8s)<br/>
-  🤖 探索 AI 智能体技术
-</p>
-</td>
-<td width="50%">
-<h3 align="center">🌍 技术环境</h3>
-<p align="center">
-  <br/>
-  💻 IDE: JetBrains / Zed / VS Code<br/>
-  🐧 熟悉 *nix 系统<br/>
-  🍎 macOS 开发环境<br/>
-  📚 持续学习者
-</p>
-</td>
-</tr>
-</table>
-
-<!-- 分割线 -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-## 🛠️ 技术栈
+<div align="center">
+  <img src="./assets/header-zh.svg" alt="JichinX — Android、后端与 AI 智能体工程师" width="100%" />
+</div>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,kotlin,go,python,android,postgres,mysql,redis,docker,kubernetes,git,linux,idea,vscode" />
+  <a href="https://github.com/JichinX/JichinX/blob/main/README.md">English</a>
+  &nbsp;·&nbsp;
+  <a href="https://JichinX.github.io/">博客</a>
+  &nbsp;·&nbsp;
+  <a href="#代表作">代表作</a>
 </p>
 
-<p align="center">
-  <b>语言：</b> Java • Kotlin • Go • Python &nbsp;&nbsp;&nbsp;
-  <b>移动：</b> Android &nbsp;&nbsp;&nbsp;
-  <b>后端：</b> Gin • Beego • GoFrame • FastAPI • SQLAlchemy<br/>
-  <b>数据库：</b> PostgreSQL • MySQL • Redis &nbsp;&nbsp;&nbsp;
-  <b>容器：</b> Docker • K8s &nbsp;&nbsp;&nbsp;
-  <b>工具：</b> JetBrains • Zed • VS Code
-</p>
+## 关于我
 
-<!-- 分割线 -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+我是许继昌（JichinX），一名常驻青岛的 Android 与后端开发者。我关注可维护的
+架构、实用的自动化工具，以及如何把 AI 智能体的想法变成真正可用的产品。
 
-## 📊 GitHub 统计
+目前主要探索移动开发、后端服务和 AI 智能体基础设施的结合点，也欢迎围绕
+Android 产品、后端系统和开发者工具展开合作。
 
-<p align="center">
-  <a href="https://github.com/JichinX">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=JichinX&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JichinX&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
-  </a>
-</p>
+## 代表作
 
-<!-- 活动图 -->
-<p align="center">
-  <a href="https://github.com/JichinX">
-    <img src="https://github-readme-activity-graph.vercel.app/api/graph?username=JichinX&bg_color=0D1117&color=4ECDC4&line=4ECDC4&point=FF6B6B&area=true&hide_border=true" width="100%"/>
-  </a>
-</p>
+### [codex-glm-proxy](https://github.com/JichinX/codex-glm-proxy)
 
-<!-- 分割线 -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+一个本地 Python 代理，让 OpenAI Codex CLI 可以接入 GLM 模型，并支持流式响应
+和工具调用，方便在同一个开发流程中切换不同模型服务。
 
-## 🏆 成就
+`Python` · `大模型` · `OpenAI Codex` · `开发者工具`
 
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=JichinX&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=15" width="100%"/>
-  </a>
-</p>
+### [AutoClick](https://github.com/JichinX/AutoClick)
 
-<!-- 分割线 -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+使用 Kotlin 开发的 Android 自动点击工具，关注直接的移动端工作流和轻量的使用体验。
 
-## 🤝 联系我
+`Android` · `Kotlin` · `自动化`
 
-<p align="center">
-  <i>欢迎探索我的仓库！目前正在深入研究 AI 智能体开发 🤖</i>
-</p>
+### [Kubernetes 管理中心](https://github.com/JichinX/CS-Backend)
 
-<!-- 底部波浪效果 -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:45B7D1,50:4ECDC4,100:FF6B6B&height=120&section=footer"/>
+包含后端、代理和可视化面板的 Kubernetes 集群管理项目，覆盖服务集成、
+集群管理和 Web 控制界面。
 
-<!-- 访客计数 -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=JichinX&color=4ECDC4&style=flat-square&label=主页访问量"/>
-</p>
+[后端](https://github.com/JichinX/CS-Backend) ·
+[代理](https://github.com/JichinX/CS-Proxy) ·
+[控制面板](https://github.com/JichinX/CS-Dashboard)
+
+## 技术栈
+
+**语言：** Java · Kotlin · Go · Python<br />
+**移动开发：** Android<br />
+**后端：** Gin · Beego · GoFrame · FastAPI · SQLAlchemy<br />
+**数据：** PostgreSQL · MySQL · Redis<br />
+**基础设施：** Docker · Kubernetes · Linux<br />
+**工具：** JetBrains IDEs · Zed · VS Code · Git
+
+## 当前探索
+
+- 使用 Codex、LangChain、LlamaIndex 和 AutoGen 构建实用的 AI 智能体工作流。
+- 通过本地服务让 AI 编程工具接入不同模型提供商。
+- 设计部署简单、易于维护和运营的后端服务。
+
+## 联系我
+
+欢迎交流 Android、后端架构或 AI 智能体工程。可以从我的
+[博客](https://JichinX.github.io/)开始，也可以在上面的仓库中提交 Issue。
+
+---
+
+<sub>本主页仅使用仓库内的 SVG 资源和纯文本，不依赖第三方图片服务。</sub>

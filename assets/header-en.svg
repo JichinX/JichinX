@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">JichinX</title>
+  <desc id="desc">Android, backend and AI agent engineer</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="0.55" stop-color="#10243e"/>
+      <stop offset="1" stop-color="#16334a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff6b6b"/>
+      <stop offset="0.5" stop-color="#4ecdc4"/>
+      <stop offset="1" stop-color="#45b7d1"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="260" rx="24" fill="url(#background)"/>
+  <rect width="1200" height="260" rx="24" fill="url(#grid)"/>
+  <circle cx="1010" cy="58" r="118" fill="#4ecdc4" fill-opacity="0.07"/>
+  <circle cx="1105" cy="220" r="92" fill="#ff6b6b" fill-opacity="0.06"/>
+  <rect x="0" y="0" width="12" height="260" rx="6" fill="url(#accent)"/>
+
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <rect x="72" y="48" width="344" height="34" rx="17" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.12"/>
+    <circle cx="92" cy="65" r="4" fill="#4ecdc4"/>
+    <text x="105" y="70" fill="#c7f9f4" font-size="13" font-weight="700" letter-spacing="1.8">ANDROID · BACKEND · AI AGENTS</text>
+
+    <text x="72" y="143" fill="#ffffff" font-size="58" font-weight="750" letter-spacing="-1.5">JichinX</text>
+    <text x="74" y="181" fill="#cbd5e1" font-size="20">Building reliable products across mobile, backend, and AI.</text>
+
+    <rect x="72" y="215" width="68" height="4" rx="2" fill="#ff6b6b"/>
+    <rect x="148" y="215" width="68" height="4" rx="2" fill="#4ecdc4"/>
+    <rect x="224" y="215" width="68" height="4" rx="2" fill="#45b7d1"/>
+  </g>
+</svg>
